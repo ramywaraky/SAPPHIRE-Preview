@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sapphire Health and Benefits//Medicare dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:medicare-open-enrollment-opens@sapphire-health-benefits
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+RRULE:FREQ=YEARLY
+SUMMARY:Medicare Open Enrollment starts today
+DESCRIPTION:For anyone who wants to join\, switch\, or drop 
+ a Medicare Advantage or Part D plan. Runs October 15 – Decem
+ ber 7 every year. Check Medicare.gov to confirm the dates.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Medicare Open Enrollment starts today
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:medicare-open-enrollment-closes@sapphire-health-benefits
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+RRULE:FREQ=YEARLY
+SUMMARY:Last day: Medicare Open Enrollment
+DESCRIPTION:For anyone who wants to join\, switch\, or drop 
+ a Medicare Advantage or Part D plan. Runs October 15 – Decem
+ ber 7 every year. Check Medicare.gov to confirm the dates.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Last day: Medicare Open Enrollment
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
